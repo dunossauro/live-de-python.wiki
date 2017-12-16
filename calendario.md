@@ -2,6 +2,7 @@
 
 | Nº | Data | Assunto |
 | -- | ---- | ------- |
+| ?? | 08/jan/18| Artes gráficas com Python (Com alexandre Villares) |
 
 ## Séries previstas para 2018
 
