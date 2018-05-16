@@ -47,7 +47,7 @@
 
 5. Como faço para dar uma live?
 
-    Converse comigo via telegram (@z4r4tu5tr4) ou me mande um e-mail (mendesxeduardo@gmail.com) e tentaremos encaixar nas datas.
+    Converse comigo via telegram (@dunossauro) ou me mande um e-mail (mendesxeduardo@gmail.com) e tentaremos encaixar nas datas.
 
 6. Essa semana vai ter live?
 
