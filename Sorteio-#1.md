@@ -50,7 +50,6 @@ https://goo.gl/forms/0Sb88Vf9DPD79W8h2
 - http://eliezerfb.eti.br/dicas-twitter.html
 - https://sites.google.com/brasnet.org/pronatecweb
 - http://kylefelipe.com/python-qgis-mais-tempo-na-vida/
-- https://github.com/guialvesp1/Graduacao
 - https://medium.com/@lucasiguape16/python-o-in%C3%ADcio-de-uma-jornada-69705ddd0cf7
 - https://medium.com/@gabyandrade/trabalhando-com-listas-em-python-parte-1-a9c9e0f5a990
 - https://escrevacodigo.blogspot.com/2018/06/aprenda-o-basico-de-python.html
