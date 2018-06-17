@@ -41,17 +41,17 @@ https://goo.gl/forms/0Sb88Vf9DPD79W8h2
 
 
 #### Respostas dentro das regras.
-https://carlosdamazio.github.io/EN-Isolating-Python-projects/
-http://betoferreira.info/Artigos/big-data-e-spark/
-https://github.com/wallyssonlima
-http://www.royopa.url.ph/2018/05/15/scraper-de-precos-de-combustiveis-da-petrobras
-https://youtu.be/bVnUY_oM3kA
-http://www.jlugao.com/CustomUser-e-Signals-M2M/
-http://eliezerfb.eti.br/dicas-twitter.html
-https://sites.google.com/brasnet.org/pronatecweb
-http://kylefelipe.com/python-qgis-mais-tempo-na-vida/
-www.youtube.com/c/mrhackerodzn
-https://github.com/guialvesp1/Graduacao
-https://medium.com/@lucasiguape16/python-o-in%C3%ADcio-de-uma-jornada-69705ddd0cf7
-https://medium.com/@gabyandrade/trabalhando-com-listas-em-python-parte-1-a9c9e0f5a990
-https://escrevacodigo.blogspot.com/2018/06/aprenda-o-basico-de-python.html
+- https://carlosdamazio.github.io/EN-Isolating-Python-projects/
+- http://betoferreira.info/Artigos/big-data-e-spark/
+- https://github.com/wallyssonlima
+- http://www.royopa.url.ph/2018/05/15/scraper-de-precos-de-combustiveis-da-petrobras
+- https://youtu.be/bVnUY_oM3kA
+- http://www.jlugao.com/CustomUser-e-Signals-M2M/
+- http://eliezerfb.eti.br/dicas-twitter.html
+- https://sites.google.com/brasnet.org/pronatecweb
+- http://kylefelipe.com/python-qgis-mais-tempo-na-vida/
+- www.youtube.com/c/mrhackerodzn
+- https://github.com/guialvesp1/Graduacao
+- https://medium.com/@lucasiguape16/python-o-in%C3%ADcio-de-uma-jornada-69705ddd0cf7
+- https://medium.com/@gabyandrade/trabalhando-com-listas-em-python-parte-1-a9c9e0f5a990
+- https://escrevacodigo.blogspot.com/2018/06/aprenda-o-basico-de-python.html
