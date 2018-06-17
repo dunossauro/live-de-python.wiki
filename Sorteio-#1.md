@@ -31,10 +31,10 @@ Se você não tem um blog pode usar o https://medium.com/, se você não tem um 
 
 Agradecimentos:
 
-Editora Novatec
-Thiago Brito
-Evaldo Wolkers
-Cláudio Rogério Carvalho Filho
+- Editora Novatec (Monica <3)
+- Thiago Brito
+- Evaldo Wolkers
+- Cláudio Rogério Carvalho Filho
 
 #### Url do sorteio:
 https://goo.gl/forms/0Sb88Vf9DPD79W8h2
