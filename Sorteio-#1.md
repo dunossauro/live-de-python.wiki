@@ -1,4 +1,4 @@
-#### Regras
+### Regras
 Se você ainda não conhece a live de python, já está na hora de conhecer: https://www.youtube.com/c/eduardomendes
 
 O objetivo desse sorteio é espalhar a palavra Pythonica por aí. Então a única coisa que você precisa fazer para participar é ensinar Python de alguma maneira. Ou seja, você pode fazer um blogpost, um vídeo, uma live, fazer um dojo. Qualquer tipo de iniciativa vale. Mas você precisa ensinar PYTHON.
@@ -13,21 +13,21 @@ O objetivo desse sorteio é simplesmente ajudar as outras pessoas a aprender alg
 Se você não tem um blog pode usar o https://medium.com/, se você não tem um canal no youtube, essa é uma boa hora pra criar um. Sério, é bem simples e você nem precisa dizer que está fazendo isso por um sorteio. Juro, nem precisa mencionar se não quiser.
 
 
-OBSERVAÇÕES:
+### OBSERVAÇÕES:
 
 1 - Só serão válidas os ensinamentos feitos depois do dia 14/05/2018
 2 - A submissão de conteúdos estará válida até o dia 17/06/2018
 3 - O resultado será divulgado na live do dia 18/06/2018
 
 
-PRÊMIOS:
+### PRÊMIOS:
 
-1 - Livro: Expressões regulares - Aurélio Martins Jargas (Editora Novatec)
-2 - Livro: Introdução à Orientação a Objetos com C++ e Python - Orlando Saraiva Jr. (Editora Novatec)
-3 - Curso: Machine Learning na Prática (https://www.udemy.com/machine-learning-na-pratica/)
-4 - Curso:  Python para Android, iOS, Windows, Linux, Mac (https://www.udemy.com/curso-de-python-android-ios-windows-linux-mac/)
-5 - Curso: Python Web Scraping (https://www.udemy.com/python-web-scraping/)
-6 - Curso: Python para Todos (https://www.udemy.com/python-3-para-todos/)
+- Livro: Expressões regulares - Aurélio Martins Jargas (Editora Novatec)
+- Livro: Introdução à Orientação a Objetos com C++ e Python - Orlando Saraiva Jr. (Editora Novatec)
+- Curso: Machine Learning na Prática (https://www.udemy.com/machine-learning-na-pratica/)
+- Curso:  Python para Android, iOS, Windows, Linux, Mac (https://www.udemy.com/curso-de-python-android-ios-windows-linux-mac/)
+- Curso: Python Web Scraping (https://www.udemy.com/python-web-scraping/)
+- Curso: Python para Todos (https://www.udemy.com/python-3-para-todos/)
 
 Agradecimentos:
 
