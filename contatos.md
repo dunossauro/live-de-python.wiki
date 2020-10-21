@@ -3,9 +3,8 @@
 | Tipo | Link |
 | ---- | ---- |
 | Telegram | https://t.me/livepython |
-| Slack    | https://livedepython.slack.com/ |
 | github   | github.com/dunossauro/live-de-python |
-| youtube  | youtube.com/c/eduardomendes |
+| youtube  | youtube.com/dunossauro |
 
 # Contatos do Eduardo
 
@@ -16,4 +15,4 @@
 | email | mendesxeduardo@gmail.com|
 | Instagram | @dunossauro |
 | linkedin  | https://www.linkedin.com/in/mendesxeduardo/ |
-| twitter   | @mendesxeduardo |
+| twitter   | @dunossauro |
